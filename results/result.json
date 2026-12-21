@@ -1,0 +1,17 @@
+{
+ "name": "ssl_vicregl",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8825,
+ "chance": 0.773,
+ "first10_loss": 28.2509,
+ "last10_loss": 16.80881,
+ "gpu_h": 0.353,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 15:01",
+ "notes": "VICRegL (Bardes et al. 2022): ResNet-18, global VICReg (25/25/1) on pooled embeddings + local VICReg on 8x8 feature vectors matched by location (crop geometry) and by feature nearest neighbour (top 20 each), weight 0.75 global / 0.25 local; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
